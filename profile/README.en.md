@@ -1,7 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.png">
-  <img src="assets/logo-dark.png" alt="Alethic Insight — 人工智能社团" width="420">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CUMT-Alethic-Insight-Lab/website/252cac87708b2200cebf266526999c9353524b01/public/wordmark-on-dark.svg">
+  <img src="https://raw.githubusercontent.com/CUMT-Alethic-Insight-Lab/website/252cac87708b2200cebf266526999c9353524b01/public/wordmark-on-light.svg" alt="Alethic Insight — From noise, structure. From structure, aletheia." width="420">
 </picture>
 
 # CUMT Alethic Insight Lab
