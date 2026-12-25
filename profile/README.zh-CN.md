@@ -11,7 +11,7 @@
 
 | 产品 | 当前入口与边界 |
 | --- | --- |
-| 招新考试 | [考试服务端当前源码仓](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-platform)与考生 [recruitment-exam-kit](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-kit) 套件；套件名称不变。 |
+| 招新考试 | [报名状态与安装包指引](https://github.com/CUMT-Alethic-Insight-Lab/join-us/blob/main/README.zh-CN.md) · [招新流程](https://github.com/CUMT-Alethic-Insight-Lab/join-us/blob/main/docs/zh-CN/process.md) · [2026 秋招公开样例](https://github.com/CUMT-Alethic-Insight-Lab/question-bank) |
 | 内部成员与组织平台 | [alethicinsight-member-platform](https://github.com/CUMT-Alethic-Insight-Lab/alethicinsight-member-platform)：成员事务、组织 API 及同包 CLI/MCP。它是独立内部产品，不是考试增量或考生套件依赖。 |
 
 我们关注：
@@ -38,7 +38,7 @@
 
 我们维护公开仓库，用于组织介绍、开源实践、学习资源、项目模板，以及部分研究工程项目。
 
-真实招新题、面试记录、评分标准、内部治理记录、凭证、未公开项目规划等敏感材料不会放入公开仓库。
+未公开的招新题、面试记录、评分标准、内部治理记录、凭证、未公开项目规划等敏感材料不会放入公开仓库。
 
 ## 参与贡献
 

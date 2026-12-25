@@ -11,7 +11,7 @@
 
 | Product | Current entry and boundary |
 | --- | --- |
-| Recruitment exam | [Current exam-server repository](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-platform) and candidate [recruitment-exam-kit](https://github.com/CUMT-Alethic-Insight-Lab/recruitment-exam-kit); the kit name stays unchanged. |
+| Recruitment exam | [Application status and installer guidance](https://github.com/CUMT-Alethic-Insight-Lab/join-us/blob/main/README.en.md) · [Process](https://github.com/CUMT-Alethic-Insight-Lab/join-us/blob/main/docs/en/process.md) · [Fall 2026 public examples](https://github.com/CUMT-Alethic-Insight-Lab/question-bank) |
 | Internal member and organization platform | [alethicinsight-member-platform](https://github.com/CUMT-Alethic-Insight-Lab/alethicinsight-member-platform): member workflows, organization API and a single CLI/MCP infra package. This is an internal product, not an exam extension or candidate-kit dependency. |
 
 We work across:
@@ -38,7 +38,7 @@ We use this name in a grounded way: our work should connect ideas with evidence,
 
 We maintain public repositories for organization documentation, open-source practice, learning resources, project templates, and selected research-engineering projects.
 
-Sensitive materials such as real recruitment questions, interview records, scoring rubrics, internal governance records, credentials, and unreleased project plans are not published in public repositories.
+Sensitive materials such as unreleased recruitment questions, interview records, scoring rubrics, internal governance records, credentials, and unreleased project plans are not published in public repositories.
 
 ## Contributing
 
